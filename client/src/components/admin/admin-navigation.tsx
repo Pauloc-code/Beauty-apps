@@ -12,6 +12,7 @@ export default function AdminNavigation({ activeSection, onSectionChange }: Admi
     { id: "gallery", label: "Galeria" },
     { id: "financial", label: "Financeiro" },
     { id: "customization", label: "Personalização" },
+    { id: "visual-editor", label: "Editor Visual" },
     { id: "settings", label: "Configurações" },
   ];
 

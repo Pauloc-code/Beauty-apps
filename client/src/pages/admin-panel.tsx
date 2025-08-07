@@ -14,6 +14,7 @@ import GallerySection from "@/components/admin/gallery-section";
 import FinancialSection from "@/components/admin/financial-section";
 import CustomizationSection from "@/components/admin/customization-section";
 import SettingsSection from "@/components/admin/settings-section";
+import VisualEditorPage from "./visual-editor-page";
 
 export default function AdminPanel() {
   const [, setLocation] = useLocation();
@@ -65,6 +66,8 @@ export default function AdminPanel() {
         return <CustomizationSection />;
       case "settings":
         return <SettingsSection />;
+      case "visual-editor":
+        return <VisualEditorPage />;
       default:
         return <DashboardSection />;
     }

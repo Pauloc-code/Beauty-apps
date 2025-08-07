@@ -51,6 +51,13 @@ export default function MobileApp() {
             >
               <i className="fas fa-desktop mr-2"></i>Painel Administrativo
             </Button>
+            <Button
+              variant="ghost"
+              className="py-4 px-6 text-sm font-medium border-b-2 border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300"
+              onClick={() => setLocation("/app-dinamico")}
+            >
+              <i className="fas fa-paint-brush mr-2"></i>App Dinâmico
+            </Button>
           </div>
         </div>
       </div>

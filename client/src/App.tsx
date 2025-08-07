@@ -6,7 +6,12 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 
 import NotFound from "@/pages/not-found";
 import MobileApp from "@/pages/mobile-app";
+import MobileAppDynamic from "@/pages/mobile-app-dynamic";
 import AdminPanel from "@/pages/admin-panel";
+import { initializeSampleData } from "@/services/firebase";
+
+// Inicializa dados de exemplo do Firebase
+initializeSampleData();
 
 function Router() {
   return (
@@ -15,6 +20,7 @@ function Router() {
       <Route path="/app" component={MobileApp} />
       <Route path="/cliente" component={MobileApp} />
       <Route path="/mobile" component={MobileApp} />
+      <Route path="/app-dinamico" component={MobileAppDynamic} />
       <Route component={NotFound} />
     </Switch>
   );
